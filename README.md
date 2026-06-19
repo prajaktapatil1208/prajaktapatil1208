@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Prajakta 👋
 
-<!--
-**prajaktapatil1208/prajaktapatil1208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Test Engineer with 4+ years of experience.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Selenium WebDriver
+- Java
+- Playwright
+- REST Assured
+- Postman
+- API Testing
+- Appium
+- SQL
+- AWS
+- Agile & Scrum
+
+## Current Focus
+
+- AI for QA
+- Playwright Automation
+- Framework Design
+- Business Analysis
+
+## Connect
+
+LinkedIn
